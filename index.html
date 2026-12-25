@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Tiếng Anh 1 - Global Success (Bản Mở Rộng Đa Kỹ Năng)</title>
+  <title>Tiếng Anh 1 - Global Success & Oxford Phonics World 1</title>
   <link rel="manifest" href="./manifest.json">
   <meta name="theme-color" content="#0ea5e9">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,288 +11,67 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f0f9ff;
-      --card: #ffffff;
-      --primary: #0ea5e9;
-      --primary-dark: #0284c7;
-      --secondary: #f97316;
-      --success: #22c55e;
-      --danger: #ef4444;
-      --purple: #8b5cf6;
-      --pink: #ec4899;
-      --text: #0f172a;
-      --muted: #64748b;
-      --radius: 20px;
+      --bg: #f0f9ff; --card: #ffffff; --primary: #0ea5e9; --primary-dark: #0284c7;
+      --secondary: #f97316; --success: #22c55e; --danger: #ef4444; --purple: #8b5cf6;
+      --pink: #ec4899; --text: #0f172a; --muted: #64748b; --radius: 20px;
       --shadow: 0 8px 24px rgba(14, 165, 233, 0.14);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
-      margin: 0;
-      font-family: 'Nunito', 'Quicksand', sans-serif;
+      margin: 0; font-family: 'Nunito', 'Quicksand', sans-serif;
       background: linear-gradient(180deg, #e0f2fe 0%, #f8fafc 100%);
-      color: var(--text);
-      min-height: 100vh;
-      padding-bottom: 40px;
+      color: var(--text); min-height: 100vh; padding-bottom: 40px;
     }
     header {
-      background: linear-gradient(135deg, #0ea5e9, #3b82f6);
-      color: #fff;
-      padding: 14px 16px;
-      position: sticky;
-      top: 0;
-      z-index: 50;
+      background: linear-gradient(135deg, #0ea5e9, #3b82f6); color: #fff;
+      padding: 14px 16px; position: sticky; top: 0; z-index: 50;
       box-shadow: 0 4px 16px rgba(2, 132, 199, 0.25);
     }
-    .header-inner {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .header-inner { max-width: 960px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .brand { display: flex; align-items: center; gap: 10px; }
-    .brand-icon {
-      width: 42px; height: 42px; border-radius: 14px;
-      background: rgba(255,255,255,0.2);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 24px;
-    }
+    .brand-icon { width: 42px; height: 42px; border-radius: 14px; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 24px; }
     .brand h1 { font-size: 18px; margin: 0; line-height: 1.2; font-weight: 900; }
     .brand p { font-size: 12px; margin: 0; opacity: 0.9; }
     .header-actions { display: flex; align-items: center; gap: 8px; }
-    .stars-badge {
-      background: #fef08a; color: #854d0e; font-weight: 900;
-      padding: 6px 12px; border-radius: 999px; font-size: 14px;
-      display: flex; align-items: center; gap: 5px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
-    .btn-test-audio {
-      background: #ffffff; color: var(--primary-dark); border: none;
-      padding: 7px 12px; border-radius: 999px; font-family: inherit;
-      font-weight: 800; font-size: 13px; cursor: pointer;
-      display: flex; align-items: center; gap: 5px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-    }
-    .btn-test-audio:active { transform: scale(0.95); }
+    .stars-badge { background: #fef08a; color: #854d0e; font-weight: 900; padding: 6px 12px; border-radius: 999px; font-size: 14px; }
+    .btn-test-audio { background: #fff; color: var(--primary-dark); border: none; padding: 7px 12px; border-radius: 999px; font-family: inherit; font-weight: 800; font-size: 13px; cursor: pointer; }
     .container { max-width: 960px; margin: 0 auto; padding: 16px; }
-    .audio-status {
-      background: #fffbeb; border: 1px solid #fde68a; color: #92400e;
-      padding: 10px 14px; border-radius: 14px; font-size: 13px; font-weight: 700;
-      margin-bottom: 14px; display: flex; align-items: center;
-      justify-content: space-between; gap: 10px; flex-wrap: wrap;
-    }
+    .audio-status { background: #fffbeb; border: 1px solid #fde68a; color: #92400e; padding: 10px 14px; border-radius: 14px; font-size: 13px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .audio-status.ok { background: #f0fdf4; border-color: #bbf7d0; color: #166534; }
-    .semester-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
-    .sem-btn {
-      flex: 1; padding: 10px 14px; border: 2px solid #cbd5e1;
-      background: #fff; color: var(--muted); border-radius: 14px;
-      font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer;
-    }
-    .sem-btn.active {
-      background: var(--primary); border-color: var(--primary); color: #fff;
-      box-shadow: 0 4px 12px rgba(14,165,233,0.3);
-    }
-    .unit-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      gap: 12px; margin-bottom: 18px;
-    }
-    .unit-card {
-      background: var(--card); border-radius: 18px; padding: 14px 12px;
-      text-align: center; border: 2px solid transparent;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
-      cursor: pointer; transition: transform 0.15s, border-color 0.15s;
-    }
-    .unit-card:hover { transform: translateY(-2px); border-color: #bae6fd; }
-    .unit-num {
-      display: inline-block; background: #e0f2fe; color: var(--primary-dark);
-      font-weight: 900; font-size: 11px; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px;
-    }
+    .top-track-tabs, .semester-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .track-btn { flex: 1; min-width: 180px; padding: 12px 14px; border: 2px solid #cbd5e1; background: #fff; color: var(--muted); border-radius: 16px; font-family: inherit; font-weight: 900; font-size: 15px; cursor: pointer; }
+    .track-btn.active { background: linear-gradient(135deg, #0284c7, #6366f1); border-color: #0284c7; color: #fff; }
+    .sem-btn { flex: 1; padding: 10px 14px; border: 2px solid #cbd5e1; background: #fff; color: var(--muted); border-radius: 14px; font-family: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
+    .sem-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .unit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .unit-card { background: var(--card); border-radius: 18px; padding: 14px 12px; text-align: center; box-shadow: 0 4px 12px rgba(15,23,42,0.06); cursor: pointer; }
+    .unit-num { display: inline-block; background: #e0f2fe; color: var(--primary-dark); font-weight: 900; font-size: 11px; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px; }
     .unit-emoji { font-size: 32px; margin: 4px 0; }
-    .unit-title { font-weight: 800; font-size: 14px; color: var(--text); }
+    .unit-title { font-weight: 800; font-size: 14px; }
     .unit-letter { font-size: 12px; color: var(--secondary); font-weight: 800; margin-top: 2px; }
-
-    .mode-bar {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-      gap: 8px; margin: 14px 0 18px;
-    }
-    .mode-btn {
-      padding: 11px 8px; border: none; border-radius: 14px;
-      background: #e2e8f0; color: #334155; font-family: inherit;
-      font-weight: 800; font-size: 13px; cursor: pointer; text-align: center;
-      transition: transform 0.1s;
-    }
-    .mode-btn:active { transform: scale(0.96); }
-    .mode-btn.active {
-      background: var(--secondary); color: #fff;
-      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35);
-    }
-
-    .panel {
-      background: var(--card); border-radius: var(--radius);
-      padding: 18px; box-shadow: var(--shadow);
-    }
-    .panel-header {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 10px; flex-wrap: wrap; margin-bottom: 10px;
-    }
+    .mode-bar { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin: 14px 0 18px; }
+    .mode-btn { padding: 11px 8px; border: none; border-radius: 14px; background: #e2e8f0; color: #334155; font-family: inherit; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .mode-btn.active { background: var(--secondary); color: #fff; }
+    .panel { background: var(--card); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+    .panel-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
     .panel-header h2 { margin: 0; font-size: 20px; font-weight: 900; color: var(--primary-dark); }
-    .back-btn {
-      background: #f1f5f9; border: none; padding: 8px 14px; border-radius: 12px;
-      font-family: inherit; font-weight: 800; cursor: pointer; color: #334155;
-    }
-
-    /* Visual SVG helper */
+    .back-btn { background: #f1f5f9; border: none; padding: 8px 14px; border-radius: 12px; font-family: inherit; font-weight: 800; cursor: pointer; color: #334155; }
     .vis-svg { display: inline-block; width: 1em; height: 1em; vertical-align: middle; }
-
-    /* Vocab */
     .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
-    .vocab-card {
-      background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 18px;
-      padding: 14px 12px; text-align: center; transition: transform 0.15s, border-color 0.15s;
-    }
-    .vocab-card.speaking { border-color: var(--primary); background: #e0f2fe; transform: scale(1.03); }
-    .vocab-emoji { font-size: 52px; margin-bottom: 6px; line-height: 1.1; }
-    .vocab-word { font-size: 22px; font-weight: 900; color: var(--text); }
-    .vocab-ipa { font-size: 13px; color: var(--muted); margin: 2px 0; }
+    .vocab-card { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 18px; padding: 14px 12px; text-align: center; cursor: pointer; }
+    .vocab-emoji { font-size: 52px; margin-bottom: 6px; }
+    .vocab-word { font-size: 22px; font-weight: 900; }
+    .vocab-ipa { font-size: 13px; color: var(--muted); }
     .vocab-vi { font-size: 15px; font-weight: 700; color: var(--primary-dark); margin-bottom: 10px; }
     .audio-btns { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
-    .btn-speak {
-      border: none; border-radius: 12px; padding: 8px 12px;
-      font-family: inherit; font-weight: 800; font-size: 13px;
-      cursor: pointer; color: #fff; background: var(--primary);
-    }
+    .btn-speak { border: none; border-radius: 12px; padding: 8px 12px; font-family: inherit; font-weight: 800; font-size: 13px; cursor: pointer; color: #fff; background: var(--primary); }
     .btn-speak.slow { background: var(--purple); }
     .btn-speak.success { background: var(--success); }
-    .btn-speak.pink { background: var(--pink); }
-    .btn-speak:active { transform: scale(0.94); }
-
-    /* Sentences */
-    .sentence-card {
-      background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 18px;
-      padding: 16px; margin-bottom: 14px;
-    }
-    .sent-en { font-size: 20px; font-weight: 900; color: var(--text); margin-bottom: 4px; }
-    .sent-vi { font-size: 15px; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
-    .builder-box {
-      background: #eff6ff; border: 2px dashed #93c5fd; border-radius: 16px;
-      padding: 14px; margin-top: 12px;
-    }
-    .builder-slots {
-      min-height: 46px; display: flex; flex-wrap: wrap; gap: 8px;
-      align-items: center; background: #fff; border-radius: 12px;
-      padding: 8px 10px; margin-bottom: 10px; border: 1px solid #bfdbfe;
-    }
-    .word-chip {
-      background: var(--primary); color: #fff; padding: 7px 12px;
-      border-radius: 10px; font-weight: 800; font-size: 15px;
-      border: none; cursor: pointer; font-family: inherit;
-    }
-    .word-chip.bank { background: #fff; color: var(--text); border: 2px solid #cbd5e1; }
-    .word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-
-    /* Quiz & Listen-Pick */
-    .quiz-box { text-align: center; padding: 10px 0; }
-    .quiz-prompt { font-size: 17px; font-weight: 800; color: var(--muted); margin-bottom: 10px; }
-    .quiz-target { font-size: 68px; margin: 10px 0; line-height: 1.1; }
-    .quiz-options {
-      display: grid; grid-template-columns: repeat(2, 1fr);
-      gap: 12px; max-width: 500px; margin: 16px auto;
-    }
-    .quiz-opt {
-      background: #f8fafc; border: 3px solid #cbd5e1; border-radius: 16px;
-      padding: 14px 10px; font-family: inherit; font-size: 18px;
-      font-weight: 900; cursor: pointer; color: var(--text);
-    }
-    .quiz-opt.emoji-opt { font-size: 48px; padding: 16px; }
-    .quiz-opt.correct { background: #dcfce7; border-color: var(--success); color: #166534; }
-    .quiz-opt.wrong { background: #fee2e2; border-color: var(--danger); color: #991b1b; }
-    .quiz-feedback { font-size: 17px; font-weight: 900; min-height: 28px; margin-top: 8px; }
-    .btn-next {
-      background: var(--success); color: #fff; border: none;
-      padding: 12px 24px; border-radius: 14px; font-family: inherit;
-      font-weight: 900; font-size: 16px; cursor: pointer; margin-top: 10px;
-    }
-
-    /* Matching */
-    .match-wrap {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
-      max-width: 560px; margin: 12px auto;
-    }
-    .match-col { display: flex; flex-direction: column; gap: 10px; }
-    .match-item {
-      background: #f8fafc; border: 3px solid #cbd5e1; border-radius: 16px;
-      padding: 14px 10px; font-family: inherit; font-weight: 900;
-      font-size: 18px; cursor: pointer; text-align: center;
-      min-height: 68px; display: flex; align-items: center; justify-content: center;
-      transition: all 0.15s;
-    }
-    .match-item.emoji { font-size: 40px; }
-    .match-item.selected { border-color: var(--primary); background: #e0f2fe; transform: scale(1.02); }
-    .match-item.matched { border-color: var(--success); background: #dcfce7; color: #166534; opacity: 0.7; pointer-events: none; }
-    .match-item.wrong { border-color: var(--danger); background: #fee2e2; }
-
-    /* Missing letter & Spelling */
-    .spell-word {
-      font-size: 36px; font-weight: 900; letter-spacing: 6px;
-      margin: 12px 0; color: var(--primary-dark);
-    }
-    .letter-slots {
-      display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
-      margin: 14px 0;
-    }
-    .letter-slot {
-      width: 44px; height: 50px; border-radius: 12px;
-      border: 3px dashed #93c5fd; background: #fff;
-      font-size: 24px; font-weight: 900; color: var(--primary-dark);
-      display: flex; align-items: center; justify-content: center;
-      cursor: pointer;
-    }
-    .letter-slot.filled { border-style: solid; border-color: var(--primary); background: #e0f2fe; }
-    .letter-bank {
-      display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
-      margin: 14px auto; max-width: 420px;
-    }
-    .letter-btn {
-      width: 46px; height: 46px; border-radius: 12px;
-      border: 2px solid #cbd5e1; background: #f8fafc;
-      font-family: inherit; font-size: 22px; font-weight: 900;
-      cursor: pointer; color: var(--text);
-    }
-    .letter-btn:active { transform: scale(0.92); }
-    .letter-btn.used { opacity: 0.3; pointer-events: none; }
-
-    /* Speaking */
-    .speak-result {
-      background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 14px;
-      padding: 12px 14px; margin: 14px auto; max-width: 460px;
-      font-size: 16px; font-weight: 800; color: var(--muted);
-      line-height: 1.4;
-    }
-    .btn-mic {
-      background: linear-gradient(135deg, #ec4899, #f43f5e);
-      color: #fff; border: none; border-radius: 999px;
-      padding: 14px 28px; font-family: inherit; font-weight: 900;
-      font-size: 18px; cursor: pointer;
-      box-shadow: 0 6px 16px rgba(236, 72, 153, 0.35);
-    }
-    .btn-mic.listening {
-      background: linear-gradient(135deg, #ef4444, #dc2626);
-      animation: pulse 0.9s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.06); }
-    }
-    .self-check-btn {
-      background: #f0fdf4; color: #166534; border: 2px solid #86efac;
-      padding: 9px 16px; border-radius: 12px; font-family: inherit;
-      font-weight: 800; font-size: 14px; cursor: pointer; margin: 8px 4px 0;
-    }
-
+    .sentence-card { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 18px; padding: 16px; margin-bottom: 14px; }
+    .phonics-banner { background: linear-gradient(135deg, #eef2ff, #e0f2fe); border: 2px solid #bae6fd; border-radius: 16px; padding: 12px 16px; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .letter-badge { font-size: 28px; font-weight: 900; color: #4338ca; background: #fff; border: 2px solid #c7d2fe; padding: 4px 14px; border-radius: 14px; }
+    .chant-box { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 16px; padding: 14px; margin-top: 14px; text-align: left; }
     .hidden { display: none !important; }
-    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; padding: 0 16px; }
   </style>
 </head>
 <body>
@@ -301,8 +80,8 @@
       <div class="brand">
         <div class="brand-icon">📘</div>
         <div>
-          <h1>Tiếng Anh 1 - Global Success</h1>
-          <p>Học từ vựng, câu & 7 dạng bài tập ôn luyện đa kỹ năng</p>
+          <h1>Tiếng Anh 1 - Global Success & Phonics</h1>
+          <p>Học từ vựng, cấu trúc câu & Phonics A–Z</p>
         </div>
       </div>
       <div class="header-actions">
@@ -311,21 +90,34 @@
       </div>
     </div>
   </header>
-
   <main class="container">
     <div class="audio-status" id="audioStatus">
-      <span>🔊 Mẹo trên Android: Bấm <b>Test Loa</b> để mở khóa âm thanh. App có 2 lớp phát âm (Online TTS + Giọng máy).</span>
+      <span>🔊 Bấm <b>Test Loa</b> để mở khóa âm thanh (Online TTS + Giọng máy).</span>
       <button class="btn-speak" style="padding:5px 10px;font-size:12px" id="btnSwitchMode">Chế độ: Tự động</button>
     </div>
-
     <div id="homeView">
-      <div class="semester-tabs">
-        <button class="sem-btn active" data-sem="1">Học kỳ 1 (Unit 1 – 8)</button>
-        <button class="sem-btn" data-sem="2">Học kỳ 2 (Unit 9 – 16)</button>
+      <div class="top-track-tabs">
+        <button class="track-btn active" id="trackGlobal">📘 Global Success (16 Units)</button>
+        <button class="track-btn" id="trackPhonics">🔤 Oxford Phonics World 1 (A–Z)</button>
       </div>
-      <div class="unit-grid" id="unitGrid"></div>
+      <div id="globalSection">
+        <div class="semester-tabs">
+          <button class="sem-btn active" data-sem="1">Học kỳ 1 (Unit 1 – 8)</button>
+          <button class="sem-btn" data-sem="2">Học kỳ 2 (Unit 9 – 16)</button>
+        </div>
+        <div class="unit-grid" id="unitGrid"></div>
+      </div>
+      <div id="phonicsSection" class="hidden"><div class="unit-grid" id="phonicsGrid"></div></div>
     </div>
-
+    <div id="phonicsView" class="hidden">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 id="phonicsHeading">Phonics Unit 1</h2>
+          <button class="back-btn" id="btnBackPhonicsHome">⬅ Chọn Phonics Unit</button>
+        </div>
+        <div id="phonicsContent"></div>
+      </div>
+    </div>
     <div id="unitView" class="hidden">
       <div class="panel">
         <div class="panel-header">
@@ -335,1304 +127,98 @@
         <div class="mode-bar">
           <button class="mode-btn active" data-mode="vocab">🗂 Từ vựng</button>
           <button class="mode-btn" data-mode="sentences">💬 Mẫu câu</button>
-          <button class="mode-btn" data-mode="complete">🧩 Hoàn thành câu</button>
-          <button class="mode-btn" data-mode="listen">👂 Nghe chọn hình</button>
-          <button class="mode-btn" data-mode="match">🔗 Nối từ & hình</button>
-          <button class="mode-btn" data-mode="missing">🔤 Điền chữ thiếu</button>
-          <button class="mode-btn" data-mode="spell">✏️ Sắp xếp chữ</button>
-          <button class="mode-btn" data-mode="quiz">🎮 Trắc nghiệm</button>
-          <button class="mode-btn" data-mode="speak">🎤 Luyện nói</button>
         </div>
-
         <div id="modeContent"></div>
       </div>
     </div>
   </main>
-
-  <footer>
-    Ứng dụng học Tiếng Anh lớp 1 bám sát SGK Global Success (16 Units). Đã sửa hình minh họa & tối ưu nhận diện giọng nói.
-  </footer>
-
   <script>
-    // Custom SVG icons for words whose Unicode emoji is inaccurate or missing
-    const CUSTOM_SVGS = {
-      // Desk (cái bàn học) - replaces chair emoji
-      desk: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="6" y="18" width="52" height="8" rx="3" fill="#d97706" stroke="#78350f" stroke-width="2.5"/>
-        <rect x="10" y="26" width="6" height="28" rx="2" fill="#92400e"/>
-        <rect x="48" y="26" width="6" height="28" rx="2" fill="#92400e"/>
-        <rect x="34" y="26" width="14" height="12" rx="2" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
-        <circle cx="41" cy="32" r="2" fill="#78350f"/>
-        <rect x="14" y="11" width="14" height="7" rx="1.5" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
-      </svg>`,
-      // Gate (cái cổng vườn) - replaces construction barrier
-      gate: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="6" y="18" width="8" height="36" rx="2" fill="#92400e"/>
-        <rect x="50" y="18" width="8" height="36" rx="2" fill="#92400e"/>
-        <path d="M14 26 Q23 14 32 22 L32 48 L14 48 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
-        <path d="M50 26 Q41 14 32 22 L32 48 L50 48 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
-        <line x1="20" y1="22" x2="20" y2="48" stroke="#b45309" stroke-width="2.5"/>
-        <line x1="26" y1="20" x2="26" y2="48" stroke="#b45309" stroke-width="2.5"/>
-        <line x1="38" y1="20" x2="38" y2="48" stroke="#b45309" stroke-width="2.5"/>
-        <line x1="44" y1="22" x2="44" y2="48" stroke="#b45309" stroke-width="2.5"/>
-        <circle cx="29" cy="36" r="2" fill="#78350f"/>
-        <circle cx="35" cy="36" r="2" fill="#78350f"/>
-      </svg>`,
-      // Hair (mái tóc) - replaces haircut emoji
-      hair: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="32" cy="36" r="18" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
-        <path d="M12 34 C10 14, 24 6, 32 8 C40 6, 54 14, 52 34 C49 23, 42 18, 36 22 C30 16, 22 18, 18 24 C15 27, 13 30, 12 34 Z" fill="#451a03" stroke="#270e02" stroke-width="2"/>
-        <path d="M14 28 C10 38, 10 48, 15 54" stroke="#451a03" stroke-width="6" stroke-linecap="round"/>
-        <path d="M50 28 C54 38, 54 48, 49 54" stroke="#451a03" stroke-width="6" stroke-linecap="round"/>
-        <circle cx="26" cy="37" r="2.2" fill="#1e293b"/>
-        <circle cx="38" cy="37" r="2.2" fill="#1e293b"/>
-        <path d="M27 44 Q32 48 37 44" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-      </svg>`,
-      // Mops (cây lau nhà) - replaces broom emoji
-      mops: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <line x1="20" y1="8" x2="36" y2="42" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
-        <rect x="29" y="39" width="16" height="6" rx="2" fill="#0284c7" transform="rotate(-24 37 42)"/>
-        <path d="M22 46 Q24 58 28 56 Q32 60 36 56 Q40 60 44 55 Q48 58 50 47 L43 42 L26 45 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
-        <line x1="29" y1="45" x2="29" y2="55" stroke="#38bdf8" stroke-width="2"/>
-        <line x1="35" y1="44" x2="36" y2="56" stroke="#38bdf8" stroke-width="2"/>
-        <line x1="41" y1="43" x2="43" y2="54" stroke="#38bdf8" stroke-width="2"/>
-      </svg>`,
-      // Top (con quay đồ chơi) - replaces cyclone emoji
-      top: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="28" y="8" width="8" height="12" rx="3" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
-        <path d="M12 30 Q32 16 52 30 Q32 42 12 30 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2.5"/>
-        <path d="M15 31 L32 54 L49 31 Q32 39 15 31 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2.5"/>
-        <path d="M21 39 Q32 44 43 39" stroke="#fef08a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-        <circle cx="32" cy="55" r="2.5" fill="#475569"/>
-      </svg>`,
-      // Lake (cái hồ) - calmer lake scene than ocean wave
-      lake: `<svg class="vis-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="4" y="6" width="56" height="52" rx="10" fill="#bae6fd"/>
-        <path d="M4 34 L18 18 L34 34 Z" fill="#16a34a"/>
-        <path d="M26 34 L44 14 L60 34 Z" fill="#15803d"/>
-        <ellipse cx="32" cy="45" rx="26" ry="11" fill="#0ea5e9" stroke="#0284c7" stroke-width="2"/>
-        <path d="M18 44 Q25 41 32 44 Q39 47 46 44" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-        <circle cx="14" cy="14" r="5" fill="#fde047"/>
-      </svg>`
-    };
-
-    function renderVisual(item) {
-      if (CUSTOM_SVGS[item.w]) return CUSTOM_SVGS[item.w];
-      return item.e;
-    }
-
     const UNITS = [
       { id: 1, sem: 1, title: "In the school playground", letter: "Bb /b/", emoji: "🛝",
-        vocab: [
-          { w: "ball", ipa: "/bɔːl/", vi: "quả bóng", e: "⚽" },
-          { w: "bike", ipa: "/baɪk/", vi: "xe đạp", e: "🚲" },
-          { w: "book", ipa: "/bʊk/", vi: "quyển sách", e: "📖" },
-          { w: "Bill", ipa: "/bɪl/", vi: "bạn Bill", e: "👦" }
-        ],
-        sentences: [
-          { en: "Hi, I'm Bill.", vi: "Xin chào, mình là Bill." },
-          { en: "Bye, Bill.", vi: "Tạm biệt, Bill." }
-        ]
+        vocab: [{ w: "ball", ipa: "/bɔːl/", vi: "quả bóng", e: "⚽" }, { w: "bike", ipa: "/baɪk/", vi: "xe đạp", e: "🚲" }, { w: "book", ipa: "/bʊk/", vi: "quyển sách", e: "📖" }, { w: "Bill", ipa: "/bɪl/", vi: "bạn Bill", e: "👦" }],
+        sentences: [{ en: "Hi, I'm Bill.", vi: "Xin chào, mình là Bill." }, { en: "Hello, I am Minh.", vi: "Xin chào, mình là Minh." }]
       },
       { id: 2, sem: 1, title: "In the dining room", letter: "Cc /k/", emoji: "🍽️",
-        vocab: [
-          { w: "cake", ipa: "/keɪk/", vi: "cái bánh", e: "🎂" },
-          { w: "car", ipa: "/kɑːr/", vi: "ô tô", e: "🚗" },
-          { w: "cat", ipa: "/kæt/", vi: "con mèo", e: "🐱" },
-          { w: "cup", ipa: "/kʌp/", vi: "cái cốc", e: "🥤" }
-        ],
-        sentences: [
-          { en: "I have a car.", vi: "Mình có một chiếc ô tô." },
-          { en: "I have a cake.", vi: "Mình có một cái bánh." }
-        ]
-      },
-      { id: 3, sem: 1, title: "At the street market", letter: "Aa /æ/", emoji: "🛒",
-        vocab: [
-          { w: "apple", ipa: "/ˈæp.əl/", vi: "quả táo", e: "🍎" },
-          { w: "bag", ipa: "/bæɡ/", vi: "cái túi", e: "🎒" },
-          { w: "can", ipa: "/kæn/", vi: "cái lon", e: "🥫" },
-          { w: "hat", ipa: "/hæt/", vi: "cái mũ", e: "👒" }
-        ],
-        sentences: [
-          { en: "This is my bag.", vi: "Đây là cái túi của mình." },
-          { en: "This is my hat.", vi: "Đây là cái mũ của mình." }
-        ]
-      },
-      { id: 4, sem: 1, title: "In the bedroom", letter: "Dd /d/", emoji: "🛏️",
-        vocab: [
-          { w: "desk", ipa: "/desk/", vi: "cái bàn học", e: "🪑" },
-          { w: "dog", ipa: "/dɒɡ/", vi: "con chó", e: "🐶" },
-          { w: "door", ipa: "/dɔːr/", vi: "cái cửa", e: "🚪" },
-          { w: "duck", ipa: "/dʌk/", vi: "con vịt", e: "🦆" }
-        ],
-        sentences: [
-          { en: "This is a dog.", vi: "Đây là một con chó." },
-          { en: "This is a desk.", vi: "Đây là một cái bàn." }
-        ]
-      },
-      { id: 5, sem: 1, title: "At the fish and chip shop", letter: "Ii /ɪ/", emoji: "🐟",
-        vocab: [
-          { w: "chicken", ipa: "/ˈtʃɪk.ɪn/", vi: "thịt gà", e: "🍗" },
-          { w: "chips", ipa: "/tʃɪps/", vi: "khoai tây chiên", e: "🍟" },
-          { w: "fish", ipa: "/fɪʃ/", vi: "cá", e: "🐟" },
-          { w: "milk", ipa: "/mɪlk/", vi: "sữa", e: "🥛" }
-        ],
-        sentences: [
-          { en: "I like chips.", vi: "Mình thích khoai tây chiên." },
-          { en: "I like milk.", vi: "Mình thích sữa." }
-        ]
-      },
-      { id: 6, sem: 1, title: "In the classroom", letter: "Ee /e/", emoji: "🏫",
-        vocab: [
-          { w: "bell", ipa: "/bel/", vi: "cái chuông", e: "🔔" },
-          { w: "pen", ipa: "/pen/", vi: "bút mực", e: "🖊️" },
-          { w: "pencil", ipa: "/ˈpen.səl/", vi: "bút chì", e: "✏️" },
-          { w: "red", ipa: "/red/", vi: "màu đỏ", e: "🔴" }
-        ],
-        sentences: [
-          { en: "It's a red pen.", vi: "Đó là một cây bút mực đỏ." },
-          { en: "It's a red bell.", vi: "Đó là một cái chuông đỏ." }
-        ]
-      },
-      { id: 7, sem: 1, title: "In the garden", letter: "Gg /ɡ/", emoji: "🌳",
-        vocab: [
-          { w: "garden", ipa: "/ˈɡɑː.dən/", vi: "khu vườn", e: "🌻" },
-          { w: "gate", ipa: "/ɡeɪt/", vi: "cái cổng", e: "🚧" },
-          { w: "girl", ipa: "/ɡɜːl/", vi: "bé gái", e: "👧" },
-          { w: "goat", ipa: "/ɡəʊt/", vi: "con dê", e: "🐐" }
-        ],
-        sentences: [
-          { en: "There's a garden.", vi: "Có một khu vườn." },
-          { en: "There's a goat.", vi: "Có một con dê." }
-        ]
-      },
-      { id: 8, sem: 1, title: "In the park", letter: "Hh /h/", emoji: "🏞️",
-        vocab: [
-          { w: "hair", ipa: "/heər/", vi: "mái tóc", e: "💇" },
-          { w: "hand", ipa: "/hænd/", vi: "bàn tay", e: "✋" },
-          { w: "head", ipa: "/hed/", vi: "cái đầu", e: "🙂" },
-          { w: "horse", ipa: "/hɔːs/", vi: "con ngựa", e: "🐴" }
-        ],
-        sentences: [
-          { en: "Touch your hair.", vi: "Chạm vào tóc của bạn." },
-          { en: "Touch your head.", vi: "Chạm vào đầu của bạn." }
-        ]
-      },
-      { id: 9, sem: 2, title: "In the shop", letter: "Oo /ɒ/", emoji: "🛍️",
-        vocab: [
-          { w: "clocks", ipa: "/klɒks/", vi: "những cái đồng hồ", e: "⏰" },
-          { w: "locks", ipa: "/lɒks/", vi: "những cái khóa", e: "🔒" },
-          { w: "mops", ipa: "/mɒps/", vi: "cây lau nhà", e: "🧹" },
-          { w: "pots", ipa: "/pɒts/", vi: "những cái nồi", e: "🍲" }
-        ],
-        sentences: [
-          { en: "How many clocks?", vi: "Có bao nhiêu cái đồng hồ?" },
-          { en: "Three.", vi: "Ba cái." }
-        ]
-      },
-      { id: 10, sem: 2, title: "At the zoo", letter: "Mm /m/", emoji: "🦁",
-        vocab: [
-          { w: "mango", ipa: "/ˈmæŋ.ɡəʊ/", vi: "quả xoài", e: "🥭" },
-          { w: "monkey", ipa: "/ˈmʌŋ.ki/", vi: "con khỉ", e: "🐵" },
-          { w: "mother", ipa: "/ˈmʌð.ər/", vi: "mẹ", e: "👩" },
-          { w: "mouse", ipa: "/maʊs/", vi: "con chuột", e: "🐭" }
-        ],
-        sentences: [
-          { en: "That's a monkey.", vi: "Kia là một con khỉ." },
-          { en: "That's a mango.", vi: "Kia là một quả xoài." }
-        ]
-      },
-      { id: 11, sem: 2, title: "At the bus stop", letter: "Uu /ʌ/", emoji: "🚌",
-        vocab: [
-          { w: "bus", ipa: "/bʌs/", vi: "xe buýt", e: "🚌" },
-          { w: "run", ipa: "/rʌn/", vi: "chạy", e: "🏃" },
-          { w: "sun", ipa: "/sʌn/", vi: "mặt trời", e: "☀️" },
-          { w: "truck", ipa: "/trʌk/", vi: "xe tải", e: "🚚" }
-        ],
-        sentences: [
-          { en: "He's running.", vi: "Cậu ấy đang chạy." },
-          { en: "She's running.", vi: "Cô ấy đang chạy." }
-        ]
-      },
-      { id: 12, sem: 2, title: "At the lake", letter: "Ll /l/", emoji: "🏞️",
-        vocab: [
-          { w: "lake", ipa: "/leɪk/", vi: "cái hồ", e: "🌊" },
-          { w: "leaf", ipa: "/liːf/", vi: "chiếc lá", e: "🍃" },
-          { w: "lemons", ipa: "/ˈlem.ənz/", vi: "những quả chanh", e: "🍋" },
-          { w: "Lucy", ipa: "/ˈluː.si/", vi: "bạn Lucy", e: "👧" }
-        ],
-        sentences: [
-          { en: "Look at Lucy.", vi: "Hãy nhìn bạn Lucy." },
-          { en: "Look at the lemons.", vi: "Hãy nhìn những quả chanh." }
-        ]
-      },
-      { id: 13, sem: 2, title: "In the school canteen", letter: "Nn /n/", emoji: "🍜",
-        vocab: [
-          { w: "bananas", ipa: "/bəˈnɑː.nəz/", vi: "những quả chuối", e: "🍌" },
-          { w: "noodles", ipa: "/ˈnuː.dəlz/", vi: "mì", e: "🍜" },
-          { w: "nuts", ipa: "/nʌts/", vi: "các loại hạt", e: "🥜" },
-          { w: "Nick", ipa: "/nɪk/", vi: "bạn Nick", e: "👦" }
-        ],
-        sentences: [
-          { en: "He's having noodles.", vi: "Cậu ấy đang ăn mì." },
-          { en: "She's having bananas.", vi: "Cô ấy đang ăn chuối." }
-        ]
-      },
-      { id: 14, sem: 2, title: "In the toy shop", letter: "Tt /t/", emoji: "🧸",
-        vocab: [
-          { w: "teddy bear", ipa: "/ˈted.i beər/", vi: "gấu bông", e: "🧸" },
-          { w: "tiger", ipa: "/ˈtaɪ.ɡər/", vi: "con hổ", e: "🐯" },
-          { w: "top", ipa: "/tɒp/", vi: "con quay", e: "🌀" },
-          { w: "turtle", ipa: "/ˈtɜː.təl/", vi: "con rùa", e: "🐢" }
-        ],
-        sentences: [
-          { en: "I can see a tiger.", vi: "Mình có thể nhìn thấy một con hổ." },
-          { en: "I can see a turtle.", vi: "Mình có thể nhìn thấy một con rùa." }
-        ]
-      },
-      { id: 15, sem: 2, title: "At the football match", letter: "Ff /f/", emoji: "⚽",
-        vocab: [
-          { w: "face", ipa: "/feɪs/", vi: "khuôn mặt", e: "😊" },
-          { w: "father", ipa: "/ˈfɑː.ðər/", vi: "bố", e: "👨" },
-          { w: "foot", ipa: "/fʊt/", vi: "bàn chân", e: "🦶" },
-          { w: "football", ipa: "/ˈfʊt.bɔːl/", vi: "bóng đá", e: "⚽" }
-        ],
-        sentences: [
-          { en: "Point to your foot.", vi: "Chỉ vào bàn chân của bạn." },
-          { en: "Point to your face.", vi: "Chỉ vào khuôn mặt của bạn." }
-        ]
-      },
-      { id: 16, sem: 2, title: "At home", letter: "Ww /w/", emoji: "🏠",
-        vocab: [
-          { w: "wash", ipa: "/wɒʃ/", vi: "rửa", e: "🧼" },
-          { w: "water", ipa: "/ˈwɔː.tər/", vi: "nước", e: "💧" },
-          { w: "Wendy", ipa: "/ˈwen.di/", vi: "bạn Wendy", e: "👧" },
-          { w: "window", ipa: "/ˈwɪn.dəʊ/", vi: "cửa sổ", e: "🪟" }
-        ],
-        sentences: [
-          { en: "How many windows can you see?", vi: "Bạn thấy bao nhiêu cái cửa sổ?" },
-          { en: "I can see six.", vi: "Mình thấy sáu cái." }
+        vocab: [{ w: "cake", ipa: "/keɪk/", vi: "cái bánh", e: "🎂" }, { w: "car", ipa: "/kɑːr/", vi: "ô tô", e: "🚗" }, { w: "cat", ipa: "/kæt/", vi: "con mèo", e: "🐱" }, { w: "cup", ipa: "/kʌp/", vi: "cái cốc", e: "🥤" }],
+        sentences: [{ en: "I have a car.", vi: "Mình có một chiếc ô tô." }, { en: "I have a cup.", vi: "Mình có một cái cốc." }]
+      }
+    ];
+    const PHONICS_UNITS = [
+      { id: "P1", unitLabel: "Phonics Unit 1", title: "Aa · Bb · Cc", emoji: "🍎",
+        letters: [
+          { letter: "Aa", sound: "/æ/", phrase: "angry apple", phraseVi: "táo đỏ", chant: "An apple, an ant, an alligator.", chantVi: "Táo, kiến, cá sấu.", words: [{ w: "apple", ipa: "/ˈæp.əl/", vi: "quả táo", e: "🍎" }, { w: "ant", ipa: "/ænt/", vi: "con kiến", e: "🐜" }] },
+          { letter: "Bb", sound: "/b/", phrase: "big bear", phraseVi: "gấu lớn", chant: "A bear, a bird, a bed.", chantVi: "Gấu, chim, giường.", words: [{ w: "bear", ipa: "/beər/", vi: "con gấu", e: "🐻" }, { w: "bird", ipa: "/bɜːd/", vi: "con chim", e: "🐦" }] },
+          { letter: "Cc", sound: "/k/", phrase: "cool cat", phraseVi: "mèo ngầu", chant: "A cat, a cup, a car.", chantVi: "Mèo, cốc, ô tô.", words: [{ w: "cat", ipa: "/kæt/", vi: "con mèo", e: "🐱" }, { w: "car", ipa: "/kɑːr/", vi: "ô tô", e: "🚗" }] }
         ]
       }
     ];
-
-    
-    const EXTRA_VOCAB = {
-      1: [
-        { w: "boy", ipa: "/bɔɪ/", vi: "bé trai", e: "👦" },
-        { w: "bye", ipa: "/baɪ/", vi: "tạm biệt", e: "👋" }
-      ],
-      2: [
-        { w: "cookie", ipa: "/ˈkʊk.i/", vi: "bánh quy", e: "🍪" },
-        { w: "milk", ipa: "/mɪlk/", vi: "sữa", e: "🥛" }
-      ],
-      3: [
-        { w: "ant", ipa: "/ænt/", vi: "con kiến", e: "🐜" },
-        { w: "map", ipa: "/mæp/", vi: "bản đồ", e: "🗺️" }
-      ],
-      4: [
-        { w: "bed", ipa: "/bed/", vi: "cái giường", e: "🛏️" },
-        { w: "doll", ipa: "/dɒl/", vi: "búp bê", e: "🪆" }
-      ],
-      5: [
-        { w: "egg", ipa: "/eɡ/", vi: "quả trứng", e: "🥚" },
-        { w: "rice", ipa: "/raɪs/", vi: "cơm", e: "🍚" }
-      ],
-      6: [
-        { w: "ruler", ipa: "/ˈruː.lər/", vi: "thước kẻ", e: "📏" },
-        { w: "eraser", ipa: "/ɪˈreɪ.zər/", vi: "cục tẩy", e: "🧼" }
-      ],
-      7: [
-        { w: "tree", ipa: "/triː/", vi: "cái cây", e: "🌳" },
-        { w: "flower", ipa: "/ˈflaʊ.ər/", vi: "bông hoa", e: "🌸" }
-      ],
-      8: [
-        { w: "ear", ipa: "/ɪər/", vi: "tai", e: "👂" },
-        { w: "eye", ipa: "/aɪ/", vi: "mắt", e: "👁️" }
-      ],
-      9: [
-        { w: "box", ipa: "/bɒks/", vi: "cái hộp", e: "📦" },
-        { w: "toy", ipa: "/tɔɪ/", vi: "đồ chơi", e: "🧸" }
-      ],
-      10: [
-        { w: "lion", ipa: "/ˈlaɪ.ən/", vi: "sư tử", e: "🦁" },
-        { w: "bear", ipa: "/beər/", vi: "con gấu", e: "🐻" }
-      ],
-      11: [
-        { w: "cup", ipa: "/kʌp/", vi: "cái cốc", e: "🥤" },
-        { w: "duck", ipa: "/dʌk/", vi: "con vịt", e: "🦆" }
-      ],
-      12: [
-        { w: "bird", ipa: "/bɜːd/", vi: "con chim", e: "🐦" },
-        { w: "boat", ipa: "/bəʊt/", vi: "con thuyền", e: "⛵" }
-      ],
-      13: [
-        { w: "cake", ipa: "/keɪk/", vi: "bánh ngọt", e: "🍰" },
-        { w: "juice", ipa: "/dʒuːs/", vi: "nước ép", e: "🧃" }
-      ],
-      14: [
-        { w: "ball", ipa: "/bɔːl/", vi: "quả bóng", e: "⚽" },
-        { w: "car", ipa: "/kɑːr/", vi: "ô tô", e: "🚗" }
-      ],
-      15: [
-        { w: "arm", ipa: "/ɑːm/", vi: "cánh tay", e: "💪" },
-        { w: "leg", ipa: "/leɡ/", vi: "cái chân", e: "🦵" }
-      ],
-      16: [
-        { w: "door", ipa: "/dɔːr/", vi: "cái cửa", e: "🚪" },
-        { w: "chair", ipa: "/tʃeər/", vi: "cái ghế", e: "🪑" }
-      ]
-    };
-
-    const EXTRA_SENTENCES = {
-      1: [{ en: "Hello, I am Minh.", vi: "Xin chào, mình là Minh." }],
-      2: [{ en: "I have a cup.", vi: "Mình có một cái cốc." }],
-      3: [{ en: "This is an apple.", vi: "Đây là một quả táo." }],
-      4: [{ en: "This is a duck.", vi: "Đây là một con vịt." }],
-      5: [{ en: "I like fish.", vi: "Mình thích cá." }],
-      6: [{ en: "It is a pencil.", vi: "Đó là một cây bút chì." }],
-      7: [{ en: "There is a girl.", vi: "Có một bé gái." }],
-      8: [{ en: "Touch your hand.", vi: "Chạm vào tay của bạn." }],
-      9: [{ en: "How many pots?", vi: "Có bao nhiêu cái nồi?" }],
-      10: [{ en: "That is a mouse.", vi: "Kia là một con chuột." }],
-      11: [{ en: "Look at the sun.", vi: "Hãy nhìn mặt trời." }],
-      12: [{ en: "Look at the leaf.", vi: "Hãy nhìn chiếc lá." }],
-      13: [{ en: "I am having noodles.", vi: "Mình đang ăn mì." }],
-      14: [{ en: "I can see a top.", vi: "Mình thấy một con quay." }],
-      15: [{ en: "Point to your hand.", vi: "Chỉ vào tay của bạn." }],
-      16: [{ en: "Wash your hands.", vi: "Rửa tay của bạn đi." }]
-    };
-
-    UNITS.forEach(u => {
-      if (EXTRA_VOCAB[u.id]) u.vocab = [...u.vocab, ...EXTRA_VOCAB[u.id]];
-      if (EXTRA_SENTENCES[u.id]) u.sentences = [...u.sentences, ...EXTRA_SENTENCES[u.id]];
-    });
-
-    // --- State ---
-    let currentSem = 1;
-    let currentUnit = null;
-    let currentMode = 'vocab';
-    let stars = Number(localStorage.getItem('ta1_stars') || 0);
-    let audioMode = 'auto';
-    let cachedVoices = [];
-    let currentAudioObj = null;
-    let activeRec = null;
-
+    let currentSem = 1, currentUnit = null, stars = Number(localStorage.getItem('ta1_stars') || 0), audioMode = 'auto', currentAudioObj = null;
     document.getElementById('starCount').textContent = stars;
-
-    function addStars(n) {
-      stars += n;
-      localStorage.setItem('ta1_stars', stars);
-      document.getElementById('starCount').textContent = stars;
-    }
-
-    function shuffle(arr) {
-      return [...arr].sort(() => Math.random() - 0.5);
-    }
-
-    // --- Two-Layer Audio Engine ---
-    function loadVoices() {
-      if ('speechSynthesis' in window) cachedVoices = window.speechSynthesis.getVoices() || [];
-    }
-    loadVoices();
-    if ('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
-      window.speechSynthesis.onvoiceschanged = loadVoices;
-    }
-
-    function setAudioStatus(msg, isOk = false) {
-      const box = document.getElementById('audioStatus');
-      box.querySelector('span').innerHTML = msg;
-      box.classList.toggle('ok', isOk);
-    }
-
-    function playBeep(freq = 660, duration = 0.08) {
-      try {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return;
-        const ctx = new AudioCtx();
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.value = freq;
-        gain.gain.value = 0.08;
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-        setTimeout(() => { osc.stop(); ctx.close(); }, duration * 1000);
-      } catch (e) {}
-    }
-
-    function speakWithWebSpeech(text, rate = 1.0) {
-      return new Promise((resolve, reject) => {
-        if (!('speechSynthesis' in window)) return reject(new Error('no_speech_api'));
-        try {
-          window.speechSynthesis.cancel();
-          const utter = new SpeechSynthesisUtterance(text);
-          const voices = cachedVoices.length ? cachedVoices : (window.speechSynthesis.getVoices() || []);
-          const enVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en-us'))
-            || voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
-          if (enVoice) utter.voice = enVoice;
-          utter.lang = enVoice ? enVoice.lang : 'en-US';
-          utter.rate = rate;
-          let settled = false;
-          const timer = setTimeout(() => { if (!settled) { settled = true; reject(new Error('timeout')); } }, 4000);
-          utter.onstart = () => setAudioStatus('🔊 Đang phát bằng giọng đọc máy (Web Speech API)', true);
-          utter.onend = () => { clearTimeout(timer); if (!settled) { settled = true; resolve(); } };
-          utter.onerror = (e) => { clearTimeout(timer); if (!settled) { settled = true; reject(e); } };
-          window.speechSynthesis.speak(utter);
-        } catch (err) { reject(err); }
-      });
-    }
-
-    function speakWithOnlineTTS(text, rate = 1.0) {
-      return new Promise((resolve, reject) => {
-        try {
-          if (currentAudioObj) { currentAudioObj.pause(); currentAudioObj = null; }
-          const speed = rate < 0.85 ? 0.24 : 1;
-          const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed=${speed}&q=${encodeURIComponent(text)}`;
-          const audio = new Audio(url);
-          audio.playbackRate = rate < 0.85 ? 0.85 : 1.0;
-          currentAudioObj = audio;
-          audio.onplay = () => setAudioStatus('🔊 Đang phát bằng âm thanh dự phòng (Online TTS)', true);
-          audio.onended = () => resolve();
-          audio.onerror = (e) => reject(e);
-          const p = audio.play();
-          if (p !== undefined) p.catch(err => reject(err));
-        } catch (err) { reject(err); }
-      });
-    }
-
-    async function speakEnglish(text, rate = 1.0, el = null) {
-      if (el) el.classList.add('speaking');
-      try {
-        if (audioMode === 'online') await speakWithOnlineTTS(text, rate);
-        else if (audioMode === 'speech') await speakWithWebSpeech(text, rate);
-        else {
-          try { await speakWithOnlineTTS(text, rate); }
-          catch (e1) { await speakWithWebSpeech(text, rate); }
+    function speakEnglish(text, rate = 1.0) {
+      const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed=${rate < 0.85 ? 0.24 : 1}&q=${encodeURIComponent(text)}`;
+      if (currentAudioObj) currentAudioObj.pause();
+      currentAudioObj = new Audio(url);
+      currentAudioObj.play().catch(() => {
+        if ('speechSynthesis' in window) {
+          const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = rate;
+          speechSynthesis.cancel(); speechSynthesis.speak(u);
         }
-      } catch (e2) {
-        setAudioStatus('⚠️ Không phát được tiếng. Hãy kiểm tra mạng hoặc bấm nút <b>Chế độ</b>.', false);
-      } finally {
-        if (el) setTimeout(() => el.classList.remove('speaking'), 400);
-      }
+      });
     }
-
-    document.getElementById('btnTestAudio').addEventListener('click', () => {
-      playBeep(700, 0.1);
-      speakEnglish('Hello! Welcome to English one Global Success.', 1.0);
-    });
-
-    document.getElementById('btnSwitchMode').addEventListener('click', (e) => {
-      const order = ['auto', 'online', 'speech'];
-      const labels = { auto: 'Chế độ: Tự động', online: 'Chế độ: Online TTS', speech: 'Chế độ: Giọng máy' };
-      audioMode = order[(order.indexOf(audioMode) + 1) % order.length];
-      e.target.textContent = labels[audioMode];
-      setAudioStatus(`Đã chuyển sang <b>${labels[audioMode]}</b>.`, true);
-    });
-
-    // --- Navigation ---
-    function stopActiveRec() {
-      if (activeRec) {
-        try { activeRec.abort(); } catch (e) {}
-        activeRec = null;
-      }
-    }
-
+    document.getElementById('btnTestAudio').onclick = () => speakEnglish('Hello! Welcome to English one.', 1.0);
+    document.getElementById('btnSwitchMode').onclick = (e) => {
+      const m = ['auto', 'online', 'speech']; audioMode = m[(m.indexOf(audioMode) + 1) % m.length];
+      e.target.textContent = 'Chế độ: ' + audioMode;
+    };
+    document.getElementById('trackGlobal').onclick = () => {
+      document.getElementById('trackGlobal').classList.add('active'); document.getElementById('trackPhonics').classList.remove('active');
+      document.getElementById('globalSection').classList.remove('hidden'); document.getElementById('phonicsSection').classList.add('hidden');
+    };
+    document.getElementById('trackPhonics').onclick = () => {
+      document.getElementById('trackPhonics').classList.add('active'); document.getElementById('trackGlobal').classList.remove('active');
+      document.getElementById('phonicsSection').classList.remove('hidden'); document.getElementById('globalSection').classList.add('hidden');
+      renderPhonicsGrid();
+    };
     function renderUnits() {
-      const grid = document.getElementById('unitGrid');
-      grid.innerHTML = '';
+      const g = document.getElementById('unitGrid'); g.innerHTML = '';
       UNITS.filter(u => u.sem === currentSem).forEach(u => {
-        const div = document.createElement('div');
-        div.className = 'unit-card';
-        div.innerHTML = `
-          <div class="unit-num">Unit ${u.id}</div>
-          <div class="unit-emoji">${u.emoji}</div>
-          <div class="unit-title">${u.title}</div>
-          <div class="unit-letter">${u.letter}</div>
-        `;
-        div.onclick = () => openUnit(u);
-        grid.appendChild(div);
+        const d = document.createElement('div'); d.className = 'unit-card';
+        d.innerHTML = `<div class="unit-num">Unit ${u.id}</div><div class="unit-emoji">${u.emoji}</div><div class="unit-title">${u.title}</div><div class="unit-letter">${u.letter}</div>`;
+        d.onclick = () => { currentUnit = u; document.getElementById('homeView').classList.add('hidden'); document.getElementById('unitView').classList.remove('hidden'); document.getElementById('unitHeading').textContent = `Unit ${u.id}: ${u.title}`; renderVocab(); };
+        g.appendChild(d);
       });
     }
-
-    document.querySelectorAll('.sem-btn').forEach(btn => {
-      btn.onclick = () => {
-        document.querySelectorAll('.sem-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentSem = Number(btn.dataset.sem);
-        renderUnits();
-      };
-    });
-
-    function openUnit(u) {
-      stopActiveRec();
-      currentUnit = u;
-      document.getElementById('homeView').classList.add('hidden');
-      document.getElementById('unitView').classList.remove('hidden');
-      document.getElementById('unitHeading').textContent = `${u.emoji} Unit ${u.id}: ${u.title}`;
-      switchMode('vocab');
-    }
-
-    document.getElementById('btnBackHome').onclick = () => {
-      stopActiveRec();
-      document.getElementById('unitView').classList.add('hidden');
-      document.getElementById('homeView').classList.remove('hidden');
-    };
-
-    document.querySelectorAll('.mode-btn').forEach(btn => {
-      btn.onclick = () => switchMode(btn.dataset.mode);
-    });
-
-    function switchMode(mode) {
-      stopActiveRec();
-      currentMode = mode;
-      document.querySelectorAll('.mode-btn').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
-      if (mode === 'vocab') renderVocab();
-      if (mode === 'sentences') renderSentences();
-      if (mode === 'complete') renderCompleteSentence();
-      if (mode === 'listen') renderListenPick();
-      if (mode === 'match') renderMatch();
-      if (mode === 'missing') renderMissingLetter();
-      if (mode === 'spell') renderSpelling();
-      if (mode === 'quiz') renderQuiz();
-      if (mode === 'speak') renderSpeaking();
-    }
-
-    // 1. Vocab Flashcards
     function renderVocab() {
-      const box = document.getElementById('modeContent');
-      box.innerHTML = '<div class="vocab-grid" id="vGrid"></div>';
-      const grid = document.getElementById('vGrid');
+      const box = document.getElementById('modeContent'); box.innerHTML = '<div class="vocab-grid"></div>';
+      const grid = box.firstChild;
       currentUnit.vocab.forEach(item => {
-        const card = document.createElement('div');
-        card.className = 'vocab-card';
-        card.innerHTML = `
-          <div class="vocab-emoji">${renderVisual(item)}</div>
-          <div class="vocab-word">${item.w}</div>
-          <div class="vocab-ipa">${item.ipa}</div>
-          <div class="vocab-vi">${item.vi}</div>
-          <div class="audio-btns">
-            <button class="btn-speak" data-rate="1">🔊 Nghe</button>
-            <button class="btn-speak slow" data-rate="0.7">🐢 Chậm</button>
-          </div>
-        `;
-        card.querySelectorAll('.btn-speak').forEach(btn => {
-          btn.onclick = (e) => { e.stopPropagation(); speakEnglish(item.w, Number(btn.dataset.rate), card); };
-        });
-        card.onclick = () => speakEnglish(item.w, 1.0, card);
-        grid.appendChild(card);
+        const c = document.createElement('div'); c.className = 'vocab-card';
+        c.innerHTML = `<div class="vocab-emoji">${item.e}</div><div class="vocab-word">${item.w}</div><div class="vocab-ipa">${item.ipa}</div><div class="vocab-vi">${item.vi}</div><div class="audio-btns"><button class="btn-speak">🔊 Nghe</button></div>`;
+        c.onclick = () => speakEnglish(item.w, 1.0); grid.appendChild(c);
       });
     }
-
-    // 2. Sentence Builder
-    function renderSentences() {
-      const box = document.getElementById('modeContent');
-      box.innerHTML = '';
-      currentUnit.sentences.forEach((s, idx) => {
-        const card = document.createElement('div');
-        card.className = 'sentence-card';
-        const cleanWords = s.en.replace(/[.?!]/g, '').split(/\s+/);
-        const shuffled = shuffle(cleanWords);
-        card.innerHTML = `
-          <div class="sent-en">${s.en}</div>
-          <div class="sent-vi">${s.vi}</div>
-          <div class="audio-btns" style="justify-content:flex-start;">
-            <button class="btn-speak" data-rate="1">🔊 Nghe câu</button>
-            <button class="btn-speak slow" data-rate="0.7">🐢 Đọc chậm</button>
-          </div>
-          <div class="builder-box">
-            <div style="font-size:13px;font-weight:800;color:#1e40af;margin-bottom:6px;">🧩 Ghép từ thành câu đúng:</div>
-            <div class="builder-slots" id="slots-${idx}"></div>
-            <div class="word-bank" id="bank-${idx}"></div>
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-              <button class="btn-speak success" id="check-${idx}">Kiểm tra</button>
-              <button class="back-btn" id="reset-${idx}">Làm lại</button>
-              <span id="fb-${idx}" style="font-weight:800;font-size:14px;"></span>
-            </div>
-          </div>
-        `;
-        card.querySelectorAll('.audio-btns .btn-speak').forEach(btn => {
-          btn.onclick = () => speakEnglish(s.en, Number(btn.dataset.rate), card);
-        });
-        box.appendChild(card);
-
-        let chosen = [];
-        const slotsEl = card.querySelector(`#slots-${idx}`);
-        const bankEl = card.querySelector(`#bank-${idx}`);
-        const fbEl = card.querySelector(`#fb-${idx}`);
-        function draw() {
-          slotsEl.innerHTML = ''; bankEl.innerHTML = '';
-          chosen.forEach((wObj, i) => {
-            const b = document.createElement('button');
-            b.className = 'word-chip'; b.textContent = wObj.text;
-            b.onclick = () => { chosen.splice(i, 1); draw(); };
-            slotsEl.appendChild(b);
+    function renderPhonicsGrid() {
+      const g = document.getElementById('phonicsGrid'); g.innerHTML = '';
+      PHONICS_UNITS.forEach(u => {
+        const d = document.createElement('div'); d.className = 'unit-card';
+        d.innerHTML = `<div class="unit-num">${u.unitLabel}</div><div class="unit-emoji">${u.emoji}</div><div class="unit-title">${u.title}</div>`;
+        d.onclick = () => {
+          document.getElementById('homeView').classList.add('hidden'); document.getElementById('phonicsView').classList.remove('hidden');
+          document.getElementById('phonicsHeading').textContent = `${u.unitLabel}: ${u.title}`;
+          const pc = document.getElementById('phonicsContent'); pc.innerHTML = '';
+          u.letters.forEach(L => {
+            const s = document.createElement('div'); s.className = 'sentence-card';
+            s.innerHTML = `<div class="phonics-banner"><span class="letter-badge">${L.letter}</span><b>${L.sound} · "${L.phrase}"</b><button class="btn-speak" onclick="speakEnglish('${L.phrase}',0.85)">🔊 Nghe</button></div><div class="chant-box"><b>${L.chant}</b><div>${L.chantVi}</div></div>`;
+            pc.appendChild(s);
           });
-          shuffled.forEach((word, i) => {
-            if (chosen.some(c => c.id === i)) return;
-            const b = document.createElement('button');
-            b.className = 'word-chip bank'; b.textContent = word;
-            b.onclick = () => { chosen.push({ id: i, text: word }); draw(); };
-            bankEl.appendChild(b);
-          });
-        }
-        draw();
-        card.querySelector(`#reset-${idx}`).onclick = () => { chosen = []; fbEl.textContent = ''; draw(); };
-        card.querySelector(`#check-${idx}`).onclick = () => {
-          if (chosen.map(c => c.text).join(' ').toLowerCase() === cleanWords.join(' ').toLowerCase()) {
-            fbEl.textContent = '🎉 Giỏi lắm! +2 ⭐'; fbEl.style.color = '#166534';
-            playBeep(880, 0.12); addStars(2); speakEnglish(s.en, 1.0);
-          } else {
-            fbEl.textContent = 'Chưa đúng rồi, bé thử lại nhé!'; fbEl.style.color = '#991b1b';
-            playBeep(260, 0.14);
-          }
         };
+        g.appendChild(d);
       });
     }
-
-    // 3. Listen & Pick Picture
-    let lpIdx = 0;
-    function renderListenPick() { lpIdx = 0; showListenPick(); }
-    function showListenPick() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const target = vocab[lpIdx % vocab.length];
-      const opts = shuffle(vocab);
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">👂 Câu ${lpIdx + 1}/${vocab.length}: Bé hãy bấm loa nghe và chọn đúng HÌNH nhé!</div>
-          <div class="audio-btns" style="margin:14px 0;">
-            <button class="btn-speak" id="lpListen" style="font-size:16px;padding:12px 22px;">🔊 Bấm nghe từ</button>
-            <button class="btn-speak slow" id="lpSlow" style="font-size:16px;padding:12px 18px;">🐢 Nghe chậm</button>
-          </div>
-          <div class="quiz-options" id="lpOpts"></div>
-          <div class="quiz-feedback" id="lpFb"></div>
-          <button class="btn-next hidden" id="lpNext">Câu tiếp theo ➡</button>
-        </div>
-      `;
-      document.getElementById('lpListen').onclick = () => speakEnglish(target.w, 1.0);
-      document.getElementById('lpSlow').onclick = () => speakEnglish(target.w, 0.7);
-      const optsEl = document.getElementById('lpOpts');
-      const fbEl = document.getElementById('lpFb');
-      const nextBtn = document.getElementById('lpNext');
-      let answered = false;
-      opts.forEach(o => {
-        const b = document.createElement('button');
-        b.className = 'quiz-opt emoji-opt';
-        b.innerHTML = `<div>${renderVisual(o)}</div><div style="font-size:13px;color:#64748b;margin-top:4px;">${o.vi}</div>`;
-        b.onclick = () => {
-          if (answered) return;
-          answered = true;
-          if (o.w === target.w) {
-            b.classList.add('correct');
-            fbEl.textContent = `🎉 Đúng rồi! Đó là "${target.w}" (+2 ⭐)`;
-            fbEl.style.color = '#166534'; playBeep(880, 0.14); addStars(2);
-          } else {
-            b.classList.add('wrong');
-            fbEl.innerHTML = `Chưa đúng! Đáp án là ${target.w} (${target.vi})`;
-            fbEl.style.color = '#991b1b'; playBeep(240, 0.14);
-          }
-          nextBtn.classList.remove('hidden');
-        };
-        optsEl.appendChild(b);
-      });
-      nextBtn.onclick = () => {
-        lpIdx++;
-        if (lpIdx >= vocab.length) {
-          box.innerHTML = `<div class="quiz-box"><div style="font-size:56px;">🏆</div><h2>Xuất sắc! Bé đã hoàn thành bài Nghe chọn hình!</h2><button class="btn-next" id="lpRestart">Luyện lại</button></div>`;
-          document.getElementById('lpRestart').onclick = renderListenPick;
-        } else showListenPick();
-      };
-    }
-
-    // 4. Matching Pairs
-    function renderMatch() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const leftItems = shuffle(vocab);
-      const rightItems = shuffle(vocab);
-      let selLeft = null, selRight = null, matchedCount = 0;
-
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">🔗 Bé hãy nối mỗi TỪ tiếng Anh ở cột trái với HÌNH ở cột phải nhé!</div>
-          <div class="match-wrap">
-            <div class="match-col" id="mLeft"></div>
-            <div class="match-col" id="mRight"></div>
-          </div>
-          <div class="quiz-feedback" id="mFb"></div>
-          <button class="btn-next hidden" id="mRestart">Chơi lại</button>
-        </div>
-      `;
-      const mLeft = document.getElementById('mLeft');
-      const mRight = document.getElementById('mRight');
-      const fb = document.getElementById('mFb');
-
-      function checkPair() {
-        if (!selLeft || !selRight) return;
-        if (selLeft.dataset.w === selRight.dataset.w) {
-          selLeft.classList.remove('selected'); selRight.classList.remove('selected');
-          selLeft.classList.add('matched'); selRight.classList.add('matched');
-          playBeep(880, 0.12);
-          speakEnglish(selLeft.dataset.w, 1.0);
-          matchedCount++;
-          fb.textContent = '🎉 Đúng rồi! +1 ⭐'; fb.style.color = '#166534';
-          addStars(1);
-          selLeft = null; selRight = null;
-          if (matchedCount === vocab.length) {
-            fb.textContent = '🏆 Tuyệt vời! Bé đã nối đúng tất cả!';
-            document.getElementById('mRestart').classList.remove('hidden');
-          }
-        } else {
-          const l = selLeft, r = selRight;
-          l.classList.add('wrong'); r.classList.add('wrong');
-          playBeep(240, 0.14);
-          fb.textContent = 'Chưa khớp, bé thử chọn lại nhé!'; fb.style.color = '#991b1b';
-          selLeft = null; selRight = null;
-          setTimeout(() => { l.classList.remove('selected', 'wrong'); r.classList.remove('selected', 'wrong'); }, 550);
-        }
-      }
-
-      leftItems.forEach(item => {
-        const b = document.createElement('button');
-        b.className = 'match-item'; b.textContent = item.w; b.dataset.w = item.w;
-        b.onclick = () => {
-          document.querySelectorAll('#mLeft .match-item').forEach(x => x.classList.remove('selected'));
-          b.classList.add('selected'); selLeft = b; speakEnglish(item.w, 1.0); checkPair();
-        };
-        mLeft.appendChild(b);
-      });
-      rightItems.forEach(item => {
-        const b = document.createElement('button');
-        b.className = 'match-item emoji'; b.innerHTML = renderVisual(item); b.dataset.w = item.w;
-        b.onclick = () => {
-          document.querySelectorAll('#mRight .match-item').forEach(x => x.classList.remove('selected'));
-          b.classList.add('selected'); selRight = b; checkPair();
-        };
-        mRight.appendChild(b);
-      });
-      document.getElementById('mRestart').onclick = renderMatch;
-    }
-
-    // 5. Missing Letter
-    let mlIdx = 0;
-    function renderMissingLetter() { mlIdx = 0; showMissingLetter(); }
-    function showMissingLetter() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const target = vocab[mlIdx % vocab.length];
-      const word = target.w.replace(/\s+/g, '');
-      const hideIdx = Math.floor(Math.random() * Math.min(word.length, 3));
-      const answerChar = word[hideIdx].toLowerCase();
-      const masked = word.split('').map((ch, i) => i === hideIdx ? '_' : ch).join(' ');
-      const alphabet = 'abcdefghijklmnopqrstuvwxyz';
-      const optsSet = new Set([answerChar]);
-      while (optsSet.size < 4) optsSet.add(alphabet[Math.floor(Math.random() * alphabet.length)]);
-      const opts = shuffle([...optsSet]);
-
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">🔤 Câu ${mlIdx + 1}/${vocab.length}: Chọn chữ cái còn thiếu nhé!</div>
-          <div class="quiz-target">${renderVisual(target)}</div>
-          <div class="spell-word">${masked}</div>
-          <div style="color:#64748b;font-weight:700;margin-bottom:10px;">Nghĩa: ${target.vi}</div>
-          <button class="btn-speak" id="mlListen">🔊 Nghe từ</button>
-          <div class="quiz-options" id="mlOpts"></div>
-          <div class="quiz-feedback" id="mlFb"></div>
-          <button class="btn-next hidden" id="mlNext">Câu tiếp theo ➡</button>
-        </div>
-      `;
-      document.getElementById('mlListen').onclick = () => speakEnglish(target.w, 1.0);
-      const optsEl = document.getElementById('mlOpts');
-      const fbEl = document.getElementById('mlFb');
-      const nextBtn = document.getElementById('mlNext');
-      let answered = false;
-      opts.forEach(ch => {
-        const b = document.createElement('button');
-        b.className = 'quiz-opt'; b.textContent = ch.toUpperCase();
-        b.onclick = () => {
-          if (answered) return;
-          answered = true;
-          if (ch === answerChar) {
-            b.classList.add('correct');
-            box.querySelector('.spell-word').textContent = target.w;
-            fbEl.textContent = `🎉 Giỏi lắm! Từ đúng là "${target.w}" (+2 ⭐)`;
-            fbEl.style.color = '#166534'; playBeep(880, 0.14); addStars(2);
-            speakEnglish(target.w, 1.0);
-          } else {
-            b.classList.add('wrong');
-            fbEl.textContent = `Chưa đúng! Chữ cần điền là "${answerChar.toUpperCase()}" (${target.w})`;
-            fbEl.style.color = '#991b1b'; playBeep(240, 0.14);
-          }
-          nextBtn.classList.remove('hidden');
-        };
-        optsEl.appendChild(b);
-      });
-      nextBtn.onclick = () => {
-        mlIdx++;
-        if (mlIdx >= vocab.length) {
-          box.innerHTML = `<div class="quiz-box"><div style="font-size:56px;">🏆</div><h2>Tuyệt vời! Bé đã hoàn thành Điền chữ cái thiếu!</h2><button class="btn-next" id="mlRestart">Chơi lại</button></div>`;
-          document.getElementById('mlRestart').onclick = renderMissingLetter;
-        } else showMissingLetter();
-      };
-    }
-
-    // 6. Spelling Scramble
-    let spIdx = 0;
-    function renderSpelling() { spIdx = 0; showSpelling(); }
-    function showSpelling() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const target = vocab[spIdx % vocab.length];
-      const letters = target.w.replace(/\s+/g, '').split('');
-      const scrambled = shuffle(letters.map((ch, i) => ({ ch, id: i })));
-      let typed = [];
-
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">✏️ Câu ${spIdx + 1}/${vocab.length}: Sắp xếp chữ cái thành từ đúng!</div>
-          <div class="quiz-target">${renderVisual(target)}</div>
-          <div style="color:#64748b;font-weight:700;margin-bottom:8px;">Nghĩa: ${target.vi}</div>
-          <button class="btn-speak" id="spListen">🔊 Nghe gợi ý</button>
-          <div class="letter-slots" id="spSlots"></div>
-          <div class="letter-bank" id="spBank"></div>
-          <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-            <button class="btn-speak success" id="spCheck">Kiểm tra</button>
-            <button class="back-btn" id="spReset">Xóa xếp lại</button>
-          </div>
-          <div class="quiz-feedback" id="spFb"></div>
-          <button class="btn-next hidden" id="spNext">Từ tiếp theo ➡</button>
-        </div>
-      `;
-      document.getElementById('spListen').onclick = () => speakEnglish(target.w, 0.85);
-      const slotsEl = document.getElementById('spSlots');
-      const bankEl = document.getElementById('spBank');
-      const fbEl = document.getElementById('spFb');
-      const nextBtn = document.getElementById('spNext');
-
-      function draw() {
-        slotsEl.innerHTML = ''; bankEl.innerHTML = '';
-        for (let i = 0; i < letters.length; i++) {
-          const s = document.createElement('div');
-          s.className = 'letter-slot' + (typed[i] ? ' filled' : '');
-          s.textContent = typed[i] ? typed[i].ch : '';
-          s.onclick = () => { if (typed[i]) { typed.splice(i, 1); draw(); } };
-          slotsEl.appendChild(s);
-        }
-        scrambled.forEach(item => {
-          const b = document.createElement('button');
-          b.className = 'letter-btn' + (typed.some(t => t.id === item.id) ? ' used' : '');
-          b.textContent = item.ch;
-          b.onclick = () => { if (typed.length < letters.length) { typed.push(item); draw(); } };
-          bankEl.appendChild(b);
-        });
-      }
-      draw();
-      document.getElementById('spReset').onclick = () => { typed = []; fbEl.textContent = ''; draw(); };
-      document.getElementById('spCheck').onclick = () => {
-        if (typed.map(t => t.ch).join('').toLowerCase() === letters.join('').toLowerCase()) {
-          fbEl.textContent = `🎉 Chính xác! "${target.w}" (+3 ⭐)`; fbEl.style.color = '#166534';
-          playBeep(880, 0.15); addStars(3); speakEnglish(target.w, 1.0);
-          nextBtn.classList.remove('hidden');
-        } else {
-          fbEl.textContent = 'Chưa đúng rồi, bé kiểm tra lại thứ tự chữ nhé!'; fbEl.style.color = '#991b1b';
-          playBeep(240, 0.15);
-        }
-      };
-      nextBtn.onclick = () => {
-        spIdx++;
-        if (spIdx >= vocab.length) {
-          box.innerHTML = `<div class="quiz-box"><div style="font-size:56px;">🏆</div><h2>Siêu đỉnh! Bé đã xếp đúng hết các từ Unit ${currentUnit.id}!</h2><button class="btn-next" id="spRestart">Chơi lại</button></div>`;
-          document.getElementById('spRestart').onclick = renderSpelling;
-        } else showSpelling();
-      };
-    }
-
-    // 6b. Sentence Completion from Scrambled Words
-    let csIdx = 0;
-    function renderCompleteSentence() { csIdx = 0; showCompleteSentence(); }
-    function showCompleteSentence() {
-      const box = document.getElementById('modeContent');
-      const sents = currentUnit.sentences;
-      const item = sents[csIdx % sents.length];
-      const cleanWords = item.en.replace(/[.?!]/g, '').split(/\s+/);
-      const pool = shuffle(cleanWords.map((w, i) => ({ id: i, text: w })));
-      let chosen = [];
-
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">🧩 Câu ${csIdx + 1}/${sents.length}: Sắp xếp các từ xáo trộn để hoàn thành câu!</div>
-          <div class="sentence-card" style="text-align:left;max-width:620px;margin:12px auto;">
-            <div class="sent-vi" style="font-size:16px;color:#0f172a;">💡 Nghĩa: ${item.vi}</div>
-            <div class="audio-btns" style="justify-content:flex-start;margin-bottom:10px;">
-              <button class="btn-speak" id="csListen">🔊 Nghe câu mẫu</button>
-              <button class="btn-speak slow" id="csSlow">🐢 Nghe chậm</button>
-              <button class="back-btn" id="csHint">👁 Gợi ý câu</button>
-            </div>
-            <div id="csHintBox" class="hidden" style="background:#fef9c3;color:#854d0e;padding:8px 12px;border-radius:10px;font-weight:800;margin-bottom:10px;">${item.en}</div>
-            <div class="builder-slots" id="csSlots" style="min-height:54px;"></div>
-            <div style="font-size:13px;font-weight:800;color:#64748b;margin-bottom:6px;">Từ đang xáo trộn (bấm để chọn):</div>
-            <div class="word-bank" id="csBank"></div>
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-              <button class="btn-speak success" id="csCheck">Kiểm tra câu</button>
-              <button class="back-btn" id="csReset">Xóa làm lại</button>
-            </div>
-          </div>
-          <div class="quiz-feedback" id="csFb"></div>
-          <button class="btn-next hidden" id="csNext">Câu tiếp theo ➡</button>
-        </div>
-      `;
-
-      document.getElementById('csListen').onclick = () => speakEnglish(item.en, 1.0);
-      document.getElementById('csSlow').onclick = () => speakEnglish(item.en, 0.7);
-      document.getElementById('csHint').onclick = () => {
-        document.getElementById('csHintBox').classList.toggle('hidden');
-      };
-
-      const slotsEl = document.getElementById('csSlots');
-      const bankEl = document.getElementById('csBank');
-      const fbEl = document.getElementById('csFb');
-      const nextBtn = document.getElementById('csNext');
-
-      function draw() {
-        slotsEl.innerHTML = '';
-        bankEl.innerHTML = '';
-        if (!chosen.length) {
-          slotsEl.innerHTML = '<span style="color:#94a3b8;font-weight:700;">Bấm các từ bên dưới để xếp thành câu...</span>';
-        }
-        chosen.forEach((wObj, i) => {
-          const b = document.createElement('button');
-          b.className = 'word-chip';
-          b.textContent = wObj.text;
-          b.onclick = () => { chosen.splice(i, 1); draw(); };
-          slotsEl.appendChild(b);
-        });
-        pool.forEach(wObj => {
-          if (chosen.some(c => c.id === wObj.id)) return;
-          const b = document.createElement('button');
-          b.className = 'word-chip bank';
-          b.textContent = wObj.text;
-          b.onclick = () => { chosen.push(wObj); draw(); };
-          bankEl.appendChild(b);
-        });
-      }
-      draw();
-
-      document.getElementById('csReset').onclick = () => {
-        chosen = [];
-        fbEl.textContent = '';
-        draw();
-      };
-
-      document.getElementById('csCheck').onclick = () => {
-        const userSent = chosen.map(c => c.text).join(' ').toLowerCase();
-        const targetSent = cleanWords.join(' ').toLowerCase();
-        if (userSent === targetSent) {
-          fbEl.textContent = `🎉 Chuẩn luôn! "${item.en}" (+3 ⭐)`;
-          fbEl.style.color = '#166534';
-          playBeep(880, 0.14);
-          addStars(3);
-          speakEnglish(item.en, 1.0);
-          nextBtn.classList.remove('hidden');
-        } else {
-          fbEl.textContent = 'Chưa đúng thứ tự rồi, bé thử sắp xếp lại nhé!';
-          fbEl.style.color = '#991b1b';
-          playBeep(240, 0.14);
-        }
-      };
-
-      nextBtn.onclick = () => {
-        csIdx++;
-        if (csIdx >= sents.length) {
-          box.innerHTML = `<div class="quiz-box"><div style="font-size:56px;">🏆</div><h2>Giỏi lắm! Bé đã hoàn thành tất cả câu của Unit ${currentUnit.id}!</h2><button class="btn-next" id="csRestart">Luyện lại</button></div>`;
-          document.getElementById('csRestart').onclick = renderCompleteSentence;
-        } else {
-          showCompleteSentence();
-        }
-      };
-    }
-
-    // 7. Quiz
-    let quizIdx = 0;
-    function renderQuiz() { quizIdx = 0; showQuizQuestion(); }
-    function showQuizQuestion() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const target = vocab[quizIdx % vocab.length];
-      const opts = shuffle(vocab);
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">🎮 Câu ${quizIdx + 1}/${vocab.length}: Nhìn hình chọn đúng từ tiếng Anh nhé!</div>
-          <div class="quiz-target">${renderVisual(target)}</div>
-          <button class="btn-speak" id="quizListen">🔊 Nghe từ</button>
-          <div class="quiz-options" id="quizOpts"></div>
-          <div class="quiz-feedback" id="quizFb"></div>
-          <button class="btn-next hidden" id="quizNext">Câu tiếp theo ➡</button>
-        </div>
-      `;
-      document.getElementById('quizListen').onclick = () => speakEnglish(target.w, 1.0);
-      const optsEl = document.getElementById('quizOpts');
-      const fbEl = document.getElementById('quizFb');
-      const nextBtn = document.getElementById('quizNext');
-      let answered = false;
-      opts.forEach(o => {
-        const b = document.createElement('button');
-        b.className = 'quiz-opt'; b.textContent = o.w;
-        b.onclick = () => {
-          if (answered) return;
-          answered = true;
-          if (o.w === target.w) {
-            b.classList.add('correct');
-            fbEl.textContent = `🎉 Tuyệt vời! "${target.w}" nghĩa là "${target.vi}" (+2 ⭐)`;
-            fbEl.style.color = '#166534'; playBeep(880, 0.15); addStars(2);
-          } else {
-            b.classList.add('wrong');
-            fbEl.textContent = `Chưa đúng rồi! Đáp án là "${target.w}"`;
-            fbEl.style.color = '#991b1b'; playBeep(240, 0.15);
-          }
-          nextBtn.classList.remove('hidden');
-        };
-        optsEl.appendChild(b);
-      });
-      nextBtn.onclick = () => {
-        quizIdx++;
-        if (quizIdx >= vocab.length) {
-          box.innerHTML = `<div class="quiz-box"><div style="font-size:56px;">🏆</div><h2>Chúc mừng bé đã hoàn thành Trắc nghiệm Unit ${currentUnit.id}!</h2><button class="btn-next" id="quizRestart">Chơi lại</button></div>`;
-          document.getElementById('quizRestart').onclick = renderQuiz;
-        } else showQuizQuestion();
-      };
-    }
-
-    // 8. Speaking Practice (Improved Fuzzy Match + Live Transcript + Detailed Errors)
-    const HOMOPHONES = {
-      ball: ['bowl', 'bawl', 'bau', 'bo', 'bon', 'born', 'all', 'call'],
-      bike: ['by', 'buy', 'bite', 'mike', 'like'],
-      book: ['look', 'cook', 'took', 'back'],
-      bill: ['bell', 'build', 'will', 'pill', 'fill'],
-      cake: ['take', 'make', 'bake', 'lake', 'kate'],
-      car: ['card', 'far', 'star', 'ca', 'bar'],
-      cat: ['cap', 'cut', 'hat', 'bat', 'mat'],
-      cup: ['cap', 'cut', 'cub', 'up', 'come'],
-      bag: ['back', 'bad', 'big', 'beg'],
-      can: ['ken', 'ten', 'man', 'pan', 'scan'],
-      hat: ['cat', 'hot', 'hit', 'had', 'at'],
-      desk: ['test', 'best', 'rest', 'deck', 'dis'],
-      dog: ['doc', 'dot', 'log', 'fog', 'dug'],
-      door: ['do', 'dog', 'for', 'four', 'doll'],
-      duck: ['dark', 'luck', 'buck', 'truck', 'dog'],
-      chips: ['chip', 'ships', 'ship', 'tips', 'cheap'],
-      fish: ['dish', 'wish', 'fit', 'five'],
-      milk: ['mill', 'silk', 'meal', 'mix'],
-      bell: ['bill', 'ball', 'sell', 'tell', 'well'],
-      pen: ['pan', 'ten', 'men', 'ben', 'pin'],
-      red: ['read', 'bed', 'head', 'let', 'led'],
-      gate: ['get', 'great', 'late', 'date', 'kate'],
-      goat: ['coat', 'boat', 'got', 'go', 'gold'],
-      hair: ['here', 'air', 'her', 'chair', 'wear'],
-      hand: ['and', 'hen', 'end', 'head', 'hat'],
-      head: ['had', 'red', 'bed', 'hat', 'hand'],
-      horse: ['house', 'course', 'force', 'hot', 'has'],
-      clocks: ['clock', 'blocks', 'block', 'lock'],
-      locks: ['lock', 'box', 'clocks', 'clock', 'lots'],
-      mops: ['mop', 'maps', 'map', 'tops', 'top', 'pops'],
-      pots: ['pot', 'parts', 'spots', 'top', 'lots', 'hot'],
-      bus: ['but', 'us', 'bug', 'boss', 'pass'],
-      run: ['one', 'ran', 'sun', 'fun', 'ron'],
-      sun: ['son', 'run', 'fun', 'one', 'some'],
-      truck: ['track', 'duck', 'luck', 'stuck'],
-      lake: ['like', 'make', 'late', 'cake'],
-      leaf: ['live', 'leave', 'life', 'lift'],
-      lemons: ['lemon', 'lennon'],
-      nick: ['neck', 'kick', 'lick', 'pick', 'next'],
-      top: ['tap', 'pop', 'stop', 'cop', 'mop'],
-      foot: ['food', 'put', 'good', 'book'],
-      wash: ['watch', 'what', 'was', 'wish']
-    };
-
-    function similarity(a, b) {
-      if (a === b) return 1;
-      const lenA = a.length, lenB = b.length;
-      if (!lenA || !lenB) return 0;
-      const dp = Array.from({ length: lenA + 1 }, () => Array(lenB + 1).fill(0));
-      for (let i = 0; i <= lenA; i++) dp[i][0] = i;
-      for (let j = 0; j <= lenB; j++) dp[0][j] = j;
-      for (let i = 1; i <= lenA; i++) {
-        for (let j = 1; j <= lenB; j++) {
-          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-          dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
-        }
-      }
-      return 1 - dp[lenA][lenB] / Math.max(lenA, lenB);
-    }
-
-    function isSpeechMatch(heard, goal) {
-      const h = heard.toLowerCase().replace(/[^a-z\s]/g, '').trim();
-      const g = goal.toLowerCase().replace(/[^a-z\s]/g, '').trim();
-      if (!h) return false;
-      if (h === g || h.includes(g) || g.includes(h)) return true;
-      // Ignore trailing 's' for plurals
-      const gNoS = g.replace(/s$/, '');
-      const hNoS = h.replace(/s$/, '');
-      if (hNoS === gNoS || h.includes(gNoS)) return true;
-      // Check known 1st-grade homophones/phonetic matches
-      const alts = HOMOPHONES[g] || [];
-      const hWords = h.split(/\s+/);
-      for (const w of hWords) {
-        if (alts.includes(w)) return true;
-        if (similarity(w, g) >= 0.6) return true;
-        if (g.length <= 4 && similarity(w, g) >= 0.5) return true;
-      }
-      return similarity(h, g) >= 0.6;
-    }
-
-    let srIdx = 0;
-    function renderSpeaking() { srIdx = 0; showSpeaking(); }
-    function showSpeaking() {
-      const box = document.getElementById('modeContent');
-      const vocab = currentUnit.vocab;
-      const target = vocab[srIdx % vocab.length];
-      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
-
-      box.innerHTML = `
-        <div class="quiz-box">
-          <div class="quiz-prompt">🎤 Từ ${srIdx + 1}/${vocab.length}: Bé nghe mẫu rồi bấm Micro đọc to nhé!</div>
-          <div class="quiz-target">${renderVisual(target)}</div>
-          <div class="vocab-word" style="font-size:32px;margin-bottom:4px;">${target.w}</div>
-          <div style="color:#64748b;font-weight:700;margin-bottom:14px;">${target.ipa} — ${target.vi}</div>
-          <div class="audio-btns" style="margin-bottom:16px;">
-            <button class="btn-speak" id="srModel">🔊 Nghe mẫu</button>
-            <button class="btn-speak slow" id="srSlow">🐢 Nghe chậm</button>
-          </div>
-          ${SpeechRec
-            ? `<button class="btn-mic" id="btnMic">🎤 Bấm để đọc</button>
-               <div class="speak-result" id="srResult">Bấm nút hồng <b>Bấm để đọc</b>, đợi chữ chuyển sang "Đang nghe..." rồi đọc to <b>"${target.w}"</b>.</div>`
-            : `<div class="speak-result">Trình duyệt này chưa hỗ trợ nhận diện giọng nói. Bé hãy nghe mẫu và đọc theo thật to cùng bố mẹ nhé!</div>`
-          }
-          <div style="margin-top:8px;">
-            <button class="self-check-btn" id="srSelfOk">✅ Bố/mẹ xác nhận bé đọc đúng (+2 ⭐)</button>
-          </div>
-          <button class="btn-next" id="srNext">Từ tiếp theo ➡</button>
-        </div>
-      `;
-      document.getElementById('srModel').onclick = () => speakEnglish(target.w, 1.0);
-      document.getElementById('srSlow').onclick = () => speakEnglish(target.w, 0.7);
-      document.getElementById('srNext').onclick = () => {
-        stopActiveRec();
-        srIdx = (srIdx + 1) % vocab.length;
-        showSpeaking();
-      };
-      document.getElementById('srSelfOk').onclick = () => {
-        const resEl = document.getElementById('srResult');
-        if (resEl) {
-          resEl.innerHTML = `🎉 Giỏi lắm! Bố/mẹ đã xác nhận bé đọc đúng <b>"${target.w}"</b> (+2 ⭐)`;
-          resEl.style.color = '#166534';
-        }
-        playBeep(880, 0.15); addStars(2);
-      };
-
-      if (SpeechRec) {
-        const micBtn = document.getElementById('btnMic');
-        const resEl = document.getElementById('srResult');
-        let isListening = false;
-
-        micBtn.onclick = () => {
-          if (isListening && activeRec) {
-            try { activeRec.stop(); } catch (e) {}
-            return;
-          }
-          // Pause TTS audio so mic doesn't conflict with speaker
-          if (currentAudioObj) { currentAudioObj.pause(); currentAudioObj = null; }
-          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-
-          try {
-            const rec = new SpeechRec();
-            activeRec = rec;
-            rec.lang = 'en-US';
-            rec.continuous = false;
-            rec.interimResults = true;
-            rec.maxAlternatives = 5;
-
-            let gotFinal = false;
-            let matched = false;
-            let lastHeard = '';
-
-            rec.onstart = () => {
-              isListening = true;
-              micBtn.classList.add('listening');
-              micBtn.textContent = '👂 Đang nghe... (bấm để dừng)';
-              resEl.innerHTML = `Đang lắng nghe... Bé hãy đọc to <b>"${target.w}"</b>!`;
-              resEl.style.color = '#0369a1';
-            };
-
-            rec.onresult = (e) => {
-              const allResults = [];
-              for (let i = 0; i < e.results.length; i++) {
-                const res = e.results[i];
-                for (let j = 0; j < res.length; j++) {
-                  allResults.push(res[j].transcript.trim());
-                }
-                if (res.isFinal) gotFinal = true;
-              }
-              lastHeard = allResults[0] || '';
-              matched = allResults.some(h => isSpeechMatch(h, target.w));
-
-              if (matched) {
-                resEl.innerHTML = `🎉 Tuyệt vời! Máy nghe được: <b>"${lastHeard}"</b> (+3 ⭐)`;
-                resEl.style.color = '#166534';
-                playBeep(880, 0.15);
-                addStars(3);
-                try { rec.stop(); } catch (err) {}
-              } else {
-                resEl.innerHTML = `Đang nghe: <b>"${lastHeard}"</b>...`;
-                resEl.style.color = '#0369a1';
-              }
-            };
-
-            rec.onerror = (err) => {
-              const code = err.error || '';
-              if (code === 'not-allowed' || code === 'service-not-allowed') {
-                resEl.innerHTML = '⚠️ Trình duyệt chưa được cấp quyền <b>Micro</b>. Hãy bấm biểu tượng ổ khóa trên thanh địa chỉ Chrome → Quyền → Bật <b>Micro</b>.';
-              } else if (code === 'no-speech') {
-                resEl.innerHTML = '🤫 Chưa nghe thấy tiếng. Bé hãy để điện thoại gần hơn và đọc to hơn một chút nhé!';
-              } else if (code === 'audio-capture') {
-                resEl.innerHTML = '⚠️ Micro đang bận (có ứng dụng khác dùng mic). Hãy đóng bớt app khác rồi thử lại.';
-              } else if (code === 'network') {
-                resEl.innerHTML = '⚠️ Lỗi mạng khi nhận diện giọng nói. Hãy kiểm tra Wi-Fi/4G nhé.';
-              } else {
-                resEl.innerHTML = `⚠️ Chưa ghi nhận được (${code || 'lỗi'}). Bé có thể thử lại hoặc bấm <b>Bố/mẹ xác nhận bé đọc đúng</b>.`;
-              }
-              resEl.style.color = '#991b1b';
-            };
-
-            rec.onend = () => {
-              isListening = false;
-              activeRec = null;
-              micBtn.classList.remove('listening');
-              micBtn.textContent = '🎤 Bấm để đọc';
-              if (!matched && lastHeard) {
-                resEl.innerHTML = `Máy nghe được: <b>"${lastHeard}"</b> (chưa giống "${target.w}"). Bé nghe mẫu rồi đọc lại nhé!`;
-                resEl.style.color = '#991b1b';
-              }
-            };
-
-            rec.start();
-          } catch (err) {
-            resEl.innerHTML = '⚠️ Không khởi động được Micro trên trình duyệt này. Bạn có thể mở app bằng <b>Google Chrome</b> trên đường dẫn <code>https://</code>.';
-            resEl.style.color = '#991b1b';
-          }
-        };
-      }
-    }
-
+    document.getElementById('btnBackHome').onclick = () => { document.getElementById('unitView').classList.add('hidden'); document.getElementById('homeView').classList.remove('hidden'); };
+    document.getElementById('btnBackPhonicsHome').onclick = () => { document.getElementById('phonicsView').classList.add('hidden'); document.getElementById('homeView').classList.remove('hidden'); };
     renderUnits();
-  </script>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
-      });
-    }
+    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   </script>
 </body>
 </html>
